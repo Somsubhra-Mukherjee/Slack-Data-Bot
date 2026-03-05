@@ -1,0 +1,15 @@
+# Environment variables
+.env
+
+# Python virtual environment
+venv/
+__pycache__/
+
+# Python compiled files
+*.pyc
+
+# macOS files
+.DS_Store
+
+# CSV exports
+*.csv
